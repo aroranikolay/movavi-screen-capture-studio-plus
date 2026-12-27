@@ -62,3 +62,4 @@ Set a fixed capture region and save it as a preset on day one. Redoing the scree
 Movavi Screen Capture Studio Plus is a product of Movavi. This page is an independent interview-style overview and is not affiliated with or endorsed by the vendor. Version-specific behaviour may change.
 
 <!-- m:29b57a981c -->
+
